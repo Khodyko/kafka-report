@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: demo-05-delivery-guarantees
+  main:
+    web-application-type: none

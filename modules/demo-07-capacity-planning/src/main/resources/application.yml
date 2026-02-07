@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: demo-07-capacity-planning
+  main:
+    web-application-type: none

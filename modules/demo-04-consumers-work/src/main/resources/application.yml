@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: demo-04-consumers-work
+  main:
+    web-application-type: none

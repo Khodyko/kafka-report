@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: demo-06-exception-handling
+  main:
+    web-application-type: none

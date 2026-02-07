@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: demo-02-producer-consumer-settings
+  main:
+    web-application-type: none

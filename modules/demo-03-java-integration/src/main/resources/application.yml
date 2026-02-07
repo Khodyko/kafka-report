@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: demo-03-java-integration
+  main:
+    web-application-type: none

@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: demo-01-direct-send-vs-kafka
+  main:
+    web-application-type: none
