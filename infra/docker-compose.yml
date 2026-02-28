@@ -2,4 +2,4 @@ services:
   kafka:
     image: TODO
     container_name: kafka
-    # TODO: KRaft режим без Zookeeper
+    # TODO: режим без Zookeeper
